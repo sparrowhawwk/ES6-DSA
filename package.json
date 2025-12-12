@@ -1,0 +1,24 @@
+{
+    "name": "data-structures-learning",
+    "version": "1.0.0",
+    "description": "Comprehensive Data Structures learning project using ECMAScript and Bun.js",
+    "type": "module",
+    "main": "src/index.js",
+    "scripts": {
+        "test": "bun test",
+        "test:watch": "bun test --watch",
+        "test:coverage": "bun test --coverage"
+    },
+    "keywords": [
+        "data-structures",
+        "algorithms",
+        "learning",
+        "ecmascript",
+        "javascript",
+        "bun"
+    ],
+    "author": "",
+    "license": "MIT",
+    "devDependencies": {},
+    "dependencies": {}
+}
